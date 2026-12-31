@@ -1,6 +1,6 @@
 # Wanted: two research software engineers and a statistician
 
-**Only if the project is funded.** I have applied for a grant and expect the answer by mid-March 2027. The pay comes from that grant. Without it there is no job.
+**Only if the project is funded.** I have applied for a grant and expect the answer by mid-March 2027. The pay comes from that grant. Without it there is no job. And most of it is paid out only if two engineers and authors from four other projects have agreed in writing by 31 May 2027.
 
 **What it is about.** AI agents write more and more research code. Sometimes every number is right and the sentence about it is wrong. I collect such cases in two versions that run, and I want to test whether a short list of questions helps an AI to find the fault. I made the list, so I must not be the judge. That is why I need you.
 
